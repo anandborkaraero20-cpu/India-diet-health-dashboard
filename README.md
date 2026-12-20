@@ -6,7 +6,7 @@ I built this project for the Data Visualisation and Communication module of my M
 
 Interactive dashboard: https://anandborkaraero20-cpu.github.io/India-diet-health-dashboard/
 
-Full report with all charts: https://anandborkaraero20-cpu.github.io/India-diet-health-dashboard/india_diet_analysis.html
+Full report with all charts: https://anandborkaraero20-cpu.github.io/India-diet-health-dashboard/India_diet_analysis.html
 
 ## Data
 
@@ -52,13 +52,13 @@ All charts use one colour code (green = vegetarian, orange = non-vegetarian, blu
 git clone https://github.com/anandborkaraero20-cpu/India-diet-health-dashboard.git
 cd India-diet-health-dashboard
 pip install -r requirements.txt
-jupyter notebook india_diet_analysis.ipynb
+jupyter notebook India_diet_analysis.ipynb
 ```
 
 ## Files
 
-- `india_diet_analysis.ipynb`: the notebook with outputs
-- `india_diet_analysis.html`: the same report as a web page
+- `India_diet_analysis.ipynb`: the notebook with outputs
+- `India_diet_analysis.html`: the same report as a web page
 - `index.html`: the interactive dashboard
 - `food_impact_India.csv`, `India_diet_statewise.csv`: the data
 - `requirements.txt`: Python packages
